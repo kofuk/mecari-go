@@ -1,0 +1,50 @@
+mecari-go includes an embedded WebAssembly build of Mecari. The example CLI
+in cmd/mecari also embeds a trained model; the library takes a caller-supplied
+model and embeds no model data.
+Mecari and its model are Copyright Google LLC, licensed under Apache-2.0.
+Source: https://github.com/google/mecari
+Source revision: b4318e17e7324275c690480b051b66405d36da92
+Model: models-20261212/mecari_readings.bin.xz
+
+The local C ABI wrapper is new code. Upstream source is compiled with its
+published Bazel dependency patches. The local wasm/no-diagnostics.patch changes
+mecari/web_demo/mecari_web_demo_core.cc to disable debug lattice construction,
+diagnostics collection, and visualization JSON generation. The trained model
+is unchanged.
+
+License texts for the following upstream libraries and runtime components are
+provided in third_party/licenses. Some are transitive/build dependencies and
+may be eliminated by the linker:
+
+  Mecari                 Apache-2.0             mecari.txt
+  Abseil                 Apache-2.0             abseil.txt
+  Gloop                  Apache-2.0             gloop.txt
+  TCMalloc               Apache-2.0             tcmalloc.txt
+  Subako NLP             Apache-2.0             subako-nlp.txt
+  FlatBuffers            Apache-2.0             flatbuffers.txt
+  ICU and Unicode data   Unicode and included notices  icu.txt
+  libunibreak            zlib-style             libunibreak.txt
+  marisa-trie            BSD-2-Clause option    marisa-trie.txt
+  xxHash                 BSD-2-Clause           xxhash.txt
+  XZ / liblzma           See component terms    xz.txt
+  RE2                    BSD-style              re2.txt
+  Protocol Buffers       BSD-style              protobuf.txt
+  Google APIs            Apache-2.0             googleapis.txt
+  gRPC                   Apache-2.0             grpc.txt
+  utf8_range             MIT                    utf8-range.txt
+  zlib                   zlib                   zlib.txt
+  BoringSSL              Included notices       boringssl.txt
+  Emscripten             MIT / NCSA and included notices  emscripten.txt
+  LLVM libc++, libc++abi, libunwind, compiler-rt, llvm-libc
+                         Apache-2.0 with LLVM exceptions and included notices
+                         libcxx.txt, libcxxabi.txt, libunwind.txt,
+                         compiler-rt.txt, llvm-libc.txt
+  musl libc              MIT and included notices  musl.txt
+
+The embedded XZ decoder uses the public-domain liblzma component.
+The corresponding upstream COPYING file explains the component boundaries.
+
+Go runtime dependencies (downloaded through Go modules):
+  github.com/tetratelabs/wazero v1.11.0: Apache-2.0
+  golang.org/x/sys v0.38.0: BSD-3-Clause
+Their license texts are also included as wazero.txt and go-x-sys.txt.

@@ -1,0 +1,53 @@
+--- a/mecari/web_demo/mecari_web_demo_core.cc
++++ b/mecari/web_demo/mecari_web_demo_core.cc
+@@ -663,16 +663,15 @@
+     return result;
+   }
+ 
+-  AnalyzerDiagnostics diagnostics;
+   ABSL_RETURN_IF_ERROR(std::visit(
+       absl::Overload{
+           [&](const LinearAnalyzer& analyzer) -> absl::Status {
+-            JapaneseLatticeMecari lattice(/*debug=*/true);
++            JapaneseLatticeMecari lattice(/*debug=*/false);
+             ABSL_ASSIGN_OR_RETURN(
+                 std::vector<JapaneseNodeMecari*> best_path,
+-                analyzer.Analyze(lattice_input, &lattice, &diagnostics));
++                analyzer.Analyze(lattice_input, &lattice, nullptr));
+             ABSL_RETURN_IF_ERROR(
+-                analyzer.PredictAccents(&lattice, best_path, &diagnostics));
++                analyzer.PredictAccents(&lattice, best_path, nullptr));
+             ABSL_ASSIGN_OR_RETURN(
+                 WebDemoExtractedTokens extracted,
+                 (ExtractTokens<JapaneseNodeMecari,
+@@ -683,19 +682,13 @@
+             result.tokens = std::move(extracted.tokens);
+             result.trailing_whitespace =
+                 std::move(extracted.trailing_whitespace);
+-            result.lattice_json =
+-                LatticeToVizJson(lattice, absl::MakeConstSpan(best_path));
+-            ABSL_ASSIGN_OR_RETURN(
+-                result.accent_lattice_json,
+-                AccentTrellisToVizJson(absl::MakeConstSpan(best_path),
+-                                       analyzer.accent_feature_extractor()));
+             return absl::OkStatus();
+           },
+           [&](const PronOnlyAnalyzer& analyzer) -> absl::Status {
+-            JapaneseLatticeMecariPronOnly lattice(/*debug=*/true);
++            JapaneseLatticeMecariPronOnly lattice(/*debug=*/false);
+             ABSL_ASSIGN_OR_RETURN(
+                 std::vector<JapaneseNodeMecariPronOnly*> best_path,
+-                analyzer.Analyze(lattice_input, &lattice, &diagnostics));
++                analyzer.Analyze(lattice_input, &lattice, nullptr));
+             ABSL_ASSIGN_OR_RETURN(
+                 WebDemoExtractedTokens extracted,
+                 (ExtractTokens<JapaneseNodeMecariPronOnly,
+@@ -706,8 +699,6 @@
+             result.tokens = std::move(extracted.tokens);
+             result.trailing_whitespace =
+                 std::move(extracted.trailing_whitespace);
+-            result.lattice_json =
+-                LatticeToVizJson(lattice, absl::MakeConstSpan(best_path));
+             return absl::OkStatus();
+           },
+       },

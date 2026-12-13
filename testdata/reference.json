@@ -1,0 +1,881 @@
+[
+  {
+    "input": "東京",
+    "result": {
+      "normalized_text": "東京",
+      "has_pitch_accent": false,
+      "tokens": [
+        {
+          "surface": "東京",
+          "normalized_surface": "東京",
+          "leading_whitespace": "",
+          "begin": 0,
+          "end": 6,
+          "parts": [
+            {
+              "pronunciation": "とうきょう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        }
+      ],
+      "trailing_whitespace": ""
+    }
+  },
+  {
+    "input": "今日はいい天気です。",
+    "result": {
+      "normalized_text": "今日はいい天気です。",
+      "has_pitch_accent": false,
+      "tokens": [
+        {
+          "surface": "今日",
+          "normalized_surface": "今日",
+          "leading_whitespace": "",
+          "begin": 0,
+          "end": 6,
+          "parts": [
+            {
+              "pronunciation": "きょう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "normalized_surface": "は",
+          "leading_whitespace": "",
+          "begin": 6,
+          "end": 9,
+          "parts": [
+            {
+              "pronunciation": "は",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "いい",
+          "normalized_surface": "いい",
+          "leading_whitespace": "",
+          "begin": 9,
+          "end": 15,
+          "parts": [
+            {
+              "pronunciation": "いい",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "天気",
+          "normalized_surface": "天気",
+          "leading_whitespace": "",
+          "begin": 15,
+          "end": 21,
+          "parts": [
+            {
+              "pronunciation": "てんき",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "normalized_surface": "です",
+          "leading_whitespace": "",
+          "begin": 21,
+          "end": 27,
+          "parts": [
+            {
+              "pronunciation": "です",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "normalized_surface": "。",
+          "leading_whitespace": "",
+          "begin": 27,
+          "end": 30,
+          "parts": [
+            {
+              "pronunciation": "sil-m",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        }
+      ],
+      "trailing_whitespace": ""
+    }
+  },
+  {
+    "input": "１２３円",
+    "result": {
+      "normalized_text": "123円",
+      "has_pitch_accent": false,
+      "tokens": [
+        {
+          "surface": "１２３",
+          "normalized_surface": "123",
+          "leading_whitespace": "",
+          "begin": 0,
+          "end": 9,
+          "parts": [
+            {
+              "pronunciation": "ひゃく",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "に",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "じゅう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "さん",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "円",
+          "normalized_surface": "円",
+          "leading_whitespace": "",
+          "begin": 9,
+          "end": 12,
+          "parts": [
+            {
+              "pronunciation": "えん",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        }
+      ],
+      "trailing_whitespace": ""
+    }
+  },
+  {
+    "input": "Googleで検索する。",
+    "result": {
+      "normalized_text": "Googleで検索する。",
+      "has_pitch_accent": false,
+      "tokens": [
+        {
+          "surface": "Google",
+          "normalized_surface": "Google",
+          "leading_whitespace": "",
+          "begin": 0,
+          "end": 6,
+          "parts": [
+            {
+              "pronunciation": "ぐーぐる",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "normalized_surface": "で",
+          "leading_whitespace": "",
+          "begin": 6,
+          "end": 9,
+          "parts": [
+            {
+              "pronunciation": "で",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "検索",
+          "normalized_surface": "検索",
+          "leading_whitespace": "",
+          "begin": 9,
+          "end": 15,
+          "parts": [
+            {
+              "pronunciation": "けんさく",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "する",
+          "normalized_surface": "する",
+          "leading_whitespace": "",
+          "begin": 15,
+          "end": 21,
+          "parts": [
+            {
+              "pronunciation": "する",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "normalized_surface": "。",
+          "leading_whitespace": "",
+          "begin": 21,
+          "end": 24,
+          "parts": [
+            {
+              "pronunciation": "sil-m",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        }
+      ],
+      "trailing_whitespace": ""
+    }
+  },
+  {
+    "input": "𠮷野家😀",
+    "result": {
+      "normalized_text": "𠮷野家😀",
+      "has_pitch_accent": false,
+      "tokens": [
+        {
+          "surface": "𠮷野",
+          "normalized_surface": "𠮷野",
+          "leading_whitespace": "",
+          "begin": 0,
+          "end": 7,
+          "parts": [
+            {
+              "pronunciation": "よしの",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "家",
+          "normalized_surface": "家",
+          "leading_whitespace": "",
+          "begin": 7,
+          "end": 10,
+          "parts": [
+            {
+              "pronunciation": "け",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "😀",
+          "normalized_surface": "😀",
+          "leading_whitespace": "",
+          "begin": 10,
+          "end": 14,
+          "parts": [
+            {
+              "pronunciation": "にっこり",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "わらう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        }
+      ],
+      "trailing_whitespace": ""
+    }
+  },
+  {
+    "input": "  東京\tです。\n",
+    "result": {
+      "normalized_text": "東京 です。",
+      "has_pitch_accent": false,
+      "tokens": [
+        {
+          "surface": "東京",
+          "normalized_surface": "東京",
+          "leading_whitespace": "  ",
+          "begin": 2,
+          "end": 8,
+          "parts": [
+            {
+              "pronunciation": "とうきょう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "です",
+          "normalized_surface": "です",
+          "leading_whitespace": "\t",
+          "begin": 9,
+          "end": 15,
+          "parts": [
+            {
+              "pronunciation": "です",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "normalized_surface": "。",
+          "leading_whitespace": "",
+          "begin": 15,
+          "end": 18,
+          "parts": [
+            {
+              "pronunciation": "sil-m",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        }
+      ],
+      "trailing_whitespace": "\n"
+    }
+  },
+  {
+    "input": "",
+    "result": {
+      "normalized_text": "",
+      "has_pitch_accent": false,
+      "tokens": [],
+      "trailing_whitespace": ""
+    }
+  },
+  {
+    "input": " \t\n",
+    "result": {
+      "normalized_text": "",
+      "has_pitch_accent": false,
+      "tokens": [],
+      "trailing_whitespace": " \t\n"
+    }
+  },
+  {
+    "input": "\"東京\"\\\n",
+    "result": {
+      "normalized_text": "\"東京\"\\",
+      "has_pitch_accent": false,
+      "tokens": [
+        {
+          "surface": "\"",
+          "normalized_surface": "\"",
+          "leading_whitespace": "",
+          "begin": 0,
+          "end": 1,
+          "parts": [
+            {
+              "pronunciation": "∅",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "東京",
+          "normalized_surface": "東京",
+          "leading_whitespace": "",
+          "begin": 1,
+          "end": 7,
+          "parts": [
+            {
+              "pronunciation": "とうきょう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "\"",
+          "normalized_surface": "\"",
+          "leading_whitespace": "",
+          "begin": 7,
+          "end": 8,
+          "parts": [
+            {
+              "pronunciation": "sil-s",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "\\",
+          "normalized_surface": "\\",
+          "leading_whitespace": "",
+          "begin": 8,
+          "end": 9,
+          "parts": [
+            {
+              "pronunciation": "ばっくすらっしゅ",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        }
+      ],
+      "trailing_whitespace": "\n"
+    }
+  },
+  {
+    "input": "2026年12月14日午後3時30分",
+    "result": {
+      "normalized_text": "2026年12月14日午後3時30分",
+      "has_pitch_accent": false,
+      "tokens": [
+        {
+          "surface": "2026",
+          "normalized_surface": "2026",
+          "leading_whitespace": "",
+          "begin": 0,
+          "end": 4,
+          "parts": [
+            {
+              "pronunciation": "にせん",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "に",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "じゅう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "ろく",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "年",
+          "normalized_surface": "年",
+          "leading_whitespace": "",
+          "begin": 4,
+          "end": 7,
+          "parts": [
+            {
+              "pronunciation": "ねん",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "12",
+          "normalized_surface": "12",
+          "leading_whitespace": "",
+          "begin": 7,
+          "end": 9,
+          "parts": [
+            {
+              "pronunciation": "じゅう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "に",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "月",
+          "normalized_surface": "月",
+          "leading_whitespace": "",
+          "begin": 9,
+          "end": 12,
+          "parts": [
+            {
+              "pronunciation": "がつ",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "14",
+          "normalized_surface": "14",
+          "leading_whitespace": "",
+          "begin": 12,
+          "end": 14,
+          "parts": [
+            {
+              "pronunciation": "じゅう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "よっ",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "日",
+          "normalized_surface": "日",
+          "leading_whitespace": "",
+          "begin": 14,
+          "end": 17,
+          "parts": [
+            {
+              "pronunciation": "か",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "午後",
+          "normalized_surface": "午後",
+          "leading_whitespace": "",
+          "begin": 17,
+          "end": 23,
+          "parts": [
+            {
+              "pronunciation": "ごご",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "3",
+          "normalized_surface": "3",
+          "leading_whitespace": "",
+          "begin": 23,
+          "end": 24,
+          "parts": [
+            {
+              "pronunciation": "さん",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "時",
+          "normalized_surface": "時",
+          "leading_whitespace": "",
+          "begin": 24,
+          "end": 27,
+          "parts": [
+            {
+              "pronunciation": "じ",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "30",
+          "normalized_surface": "30",
+          "leading_whitespace": "",
+          "begin": 27,
+          "end": 29,
+          "parts": [
+            {
+              "pronunciation": "さん",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "じゅっ",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "分",
+          "normalized_surface": "分",
+          "leading_whitespace": "",
+          "begin": 29,
+          "end": 32,
+          "parts": [
+            {
+              "pronunciation": "ぷん",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        }
+      ],
+      "trailing_whitespace": ""
+    }
+  },
+  {
+    "input": "私はOpenAIでAIを研究しています。",
+    "result": {
+      "normalized_text": "私はOpenAIでAIを研究しています。",
+      "has_pitch_accent": false,
+      "tokens": [
+        {
+          "surface": "私",
+          "normalized_surface": "私",
+          "leading_whitespace": "",
+          "begin": 0,
+          "end": 3,
+          "parts": [
+            {
+              "pronunciation": "わたし",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "は",
+          "normalized_surface": "は",
+          "leading_whitespace": "",
+          "begin": 3,
+          "end": 6,
+          "parts": [
+            {
+              "pronunciation": "は",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "OpenAI",
+          "normalized_surface": "OpenAI",
+          "leading_whitespace": "",
+          "begin": 6,
+          "end": 12,
+          "parts": [
+            {
+              "pronunciation": "おーぷんえーあい",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "で",
+          "normalized_surface": "で",
+          "leading_whitespace": "",
+          "begin": 12,
+          "end": 15,
+          "parts": [
+            {
+              "pronunciation": "で",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "AI",
+          "normalized_surface": "AI",
+          "leading_whitespace": "",
+          "begin": 15,
+          "end": 17,
+          "parts": [
+            {
+              "pronunciation": "えー",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            },
+            {
+              "pronunciation": "あい",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "を",
+          "normalized_surface": "を",
+          "leading_whitespace": "",
+          "begin": 17,
+          "end": 20,
+          "parts": [
+            {
+              "pronunciation": "を",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "研究",
+          "normalized_surface": "研究",
+          "leading_whitespace": "",
+          "begin": 20,
+          "end": 26,
+          "parts": [
+            {
+              "pronunciation": "けんきゅう",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "し",
+          "normalized_surface": "し",
+          "leading_whitespace": "",
+          "begin": 26,
+          "end": 29,
+          "parts": [
+            {
+              "pronunciation": "し",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "て",
+          "normalized_surface": "て",
+          "leading_whitespace": "",
+          "begin": 29,
+          "end": 32,
+          "parts": [
+            {
+              "pronunciation": "て",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "い",
+          "normalized_surface": "い",
+          "leading_whitespace": "",
+          "begin": 32,
+          "end": 35,
+          "parts": [
+            {
+              "pronunciation": "い",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "ます",
+          "normalized_surface": "ます",
+          "leading_whitespace": "",
+          "begin": 35,
+          "end": 41,
+          "parts": [
+            {
+              "pronunciation": "ます",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        },
+        {
+          "surface": "。",
+          "normalized_surface": "。",
+          "leading_whitespace": "",
+          "begin": 41,
+          "end": 44,
+          "parts": [
+            {
+              "pronunciation": "sil-m",
+              "has_accent": false,
+              "phrase_start": false,
+              "accent_type": 0
+            }
+          ]
+        }
+      ],
+      "trailing_whitespace": ""
+    }
+  }
+]
